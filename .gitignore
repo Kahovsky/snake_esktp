@@ -1,0 +1,20 @@
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# Результаты сборки
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Пользовательские настройки IDE
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Временные файлы
+*.tmp
+*.log
